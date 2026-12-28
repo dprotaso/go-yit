@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	github.com/onsi/ginkgo v1.16.5
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.5
 	go.yaml.in/yaml/v4 v4.0.0
 )
 
